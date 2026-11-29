@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Bipana Shrestha — simple, thoughtful digital work."
+    />
+    <title>Bipana Shrestha — Portfolio</title>
+
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        if (savedTheme === "dark" || savedTheme === "light") {
+          document.documentElement.dataset.theme = savedTheme;
+        } else if (
+          window.matchMedia &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches
+        ) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch (error) {
+        /* Theme defaults to light if storage is unavailable. */
+      }
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="#home" aria-label="Bipana Shrestha, home">
+          <span class="brand__mark">BS</span>
+          <span class="brand__name">Bipana Shrestha</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="is-active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch to dark theme"
+          >
+            <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+            <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+          </button>
+
+          <button
+            class="icon-btn nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__copy reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> Hello, I’m</p>
+            <h1>Bipana <em>Shrestha</em></h1>
+            <p class="hero__lead">
+              I create simple, thoughtful digital experiences — where calm
+              design meets clean code.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">View my work <span aria-hidden="true">→</span></a>
+              <a class="btn btn--ghost" href="#contact">Get in touch</a>
+            </div>
+
+            <p class="hero__note">
+              <span class="dot" aria-hidden="true"></span>
+              BCA student, 6th semester · V.S. International College
+            </p>
+          </div>
+
+          <div class="hero__visual reveal" aria-hidden="true">
+            <div class="portrait-card">
+              <div class="portrait-card__ring ring--one"></div>
+              <div class="portrait-card__ring ring--two"></div>
+              <div class="monogram">BS</div>
+              <span class="floating-tag floating-tag--top">Design</span>
+              <span class="floating-tag floating-tag--bottom">Code</span>
+              <span class="portrait-card__caption">Made with intention</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="container scroll-hint">
+          <a href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> 01 / About</p>
+            <h2>A little about me</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <p class="lead">
+                I’m Bipana — a BCA sixth-semester student at V.S. International
+                College and a curious builder who believes the best digital
+                things feel effortless.
+              </p>
+              <p>
+                I enjoy taking an idea from a rough sketch to something clear,
+                useful, and quietly beautiful. My approach is simple: understand
+                the problem, remove what isn’t needed, and polish what remains.
+              </p>
+              <p>
+                When I’m not learning something new, I’m usually noticing small
+                details — a good typeface, a thoughtful interaction, or the way
+                a page just feels right.
+              </p>
+            </div>
+
+            <div class="value-grid reveal">
+              <article class="value-card">
+                <span class="value-card__num">01</span>
+                <h3>Curious</h3>
+                <p>Always asking “why” and looking for a better way.</p>
+              </article>
+              <article class="value-card">
+                <span class="value-card__num">02</span>
+                <h3>Careful</h3>
+                <p>Small details matter, especially the ones people feel.</p>
+              </article>
+              <article class="value-card">
+                <span class="value-card__num">03</span>
+                <h3>Calm</h3>
+                <p>Simple, clear, and never noisier than it needs to be.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> 02 / Skills</p>
+            <h2>What I bring to the table</h2>
+          </div>
+
+          <div class="skill-grid">
+            <article class="skill-card reveal">
+              <span class="skill-card__icon" aria-hidden="true">◇</span>
+              <h3>Frontend</h3>
+              <p>Structure and style that feels natural on every screen.</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <span class="skill-card__icon" aria-hidden="true">◒</span>
+              <h3>Design</h3>
+              <p>Quiet visuals built on rhythm, hierarchy, and restraint.</p>
+              <ul class="tags">
+                <li>Layout</li>
+                <li>Typography</li>
+                <li>Color</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <span class="skill-card__icon" aria-hidden="true">✦</span>
+              <h3>Foundations</h3>
+              <p>The habits that make the work thoughtful and dependable.</p>
+              <ul class="tags">
+                <li>Problem solving</li>
+                <li>Collaboration</li>
+                <li>Learning</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> 03 / Projects</p>
+            <h2>A few things I’ve made</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-card__top">
+                <span>Web · Concept</span>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>Studio Landing Page</h3>
+              <p>
+                A warm, minimal page for a creative studio — built around strong
+                type and generous space.
+              </p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <button class="text-btn" type="button" data-project="studio">
+                View details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-card__top">
+                <span>Tool · Concept</span>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>Focus Timer</h3>
+              <p>
+                A gentle little timer for deep work, with soft transitions and
+                just enough feedback.
+              </p>
+              <ul class="tags">
+                <li>JavaScript</li>
+                <li>UI</li>
+              </ul>
+              <button class="text-btn" type="button" data-project="focus">
+                View details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-card__top">
+                <span>App · Concept</span>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>Notes, Simply</h3>
+              <p>
+                A distraction-free notes space for capturing thoughts and
+                finding them again easily.
+              </p>
+              <ul class="tags">
+                <li>Local storage</li>
+                <li>JavaScript</li>
+              </ul>
+              <button class="text-btn" type="button" data-project="notes">
+                View details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="blog">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> 04 / Blog</p>
+            <h2>Getting a <em>.com.np</em> domain</h2>
+          </div>
+
+          <div class="guide-card reveal">
+            <div class="guide-card__main">
+              <p class="guide-lead">
+                Nepal’s .np domains are free to register through the official
+                registry. Here is the short version of how I understand the
+                process.
+              </p>
+
+              <ol class="guide-list">
+                <li>
+                  <strong>Check your name.</strong> Search at
+                  <a href="https://register.com.np/" target="_blank" rel="noreferrer">register.com.np</a>
+                  under <code>.com.np</code>. For a personal request, the name
+                  should be based on your name as written in your ID document.
+                </li>
+                <li>
+                  <strong>Create an account.</strong> Click “Register Now”, sign
+                  up with your real name and a working email, then verify your
+                  email.
+                </li>
+                <li>
+                  <strong>Fill the application.</strong> Use the name that
+                  matches your document — a nickname or a brand you do not own
+                  is a common reason for rejection.
+                </li>
+                <li>
+                  <strong>Add two nameservers.</strong> Enter Primary NS and
+                  Secondary NS as FQDNs, such as
+                  <code>ada.ns.cloudflare.com</code> and
+                  <code>paul.ns.cloudflare.com</code> — never IP addresses. If
+                  you use Cloudflare, copy the two nameservers it gives you.
+                </li>
+                <li>
+                  <strong>Upload your documents and submit.</strong> Accepted
+                  formats are jpg, jpeg, png, gif and svg, up to 800 KB each.
+                </li>
+                <li>
+                  <strong>Wait for approval.</strong> The registry says it takes
+                  at least 24 hours, and sometimes longer. Watch your email.
+                </li>
+              </ol>
+            </div>
+
+            <aside class="guide-side">
+              <div class="guide-note">
+                <h4>Before you start</h4>
+                <ul>
+                  <li>Citizenship, passport, driving licence, voter card, NRN ID or resident visa.</li>
+                  <li>An email you check regularly.</li>
+                  <li>Your two nameservers ready to paste in.</li>
+                </ul>
+              </div>
+
+              <div class="guide-note">
+                <h4>Nameservers from Cloudflare</h4>
+                <ol class="guide-mini-list">
+                  <li>
+                    Add your domain in Cloudflare on the <strong>Free</strong>
+                    plan and choose <strong>Full setup</strong>.
+                  </li>
+                  <li>
+                    Cloudflare shows two nameservers, such as
+                    <code>ada.ns.cloudflare.com</code> and
+                    <code>paul.ns.cloudflare.com</code>.
+                  </li>
+                  <li>
+                    Paste them into the <strong>Primary NS</strong> and
+                    <strong>Secondary NS</strong> fields of the .np form.
+                  </li>
+                </ol>
+                <p>
+                  These are hostnames, not IP addresses — that is exactly what
+                  the registry wants.
+                </p>
+              </div>
+
+              <div class="guide-note">
+                <h4>Good to know</h4>
+                <p>
+                  Registration is free and first-come, first-served. Since
+                  December 2024 there is also a reverification process for
+                  existing domains.
+                </p>
+              </div>
+
+              <a class="btn btn--ghost" href="https://register.com.np/how-to-register-np-domain" target="_blank" rel="noreferrer">
+                Official registry guide <span aria-hidden="true">↗</span>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> 05 / Contact</p>
+            <h2>Let’s build something <em>good.</em></h2>
+            <p>
+              Have an idea, a question, or just want to say hello? My inbox is
+              open.
+            </p>
+
+            <div class="contact-actions">
+              <a class="btn btn--primary" id="emailLink" href="mailto:hello@bipanashrestha.com">
+                hello@bipanashrestha.com
+              </a>
+              <button class="btn btn--ghost" id="copyEmail" type="button">
+                Copy email
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Bipana Shrestha. Made with care.</p>
+        <a class="back-to-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel">
+        <button class="modal__close" type="button" data-close-modal aria-label="Close project details">×</button>
+        <p class="eyebrow" id="modalEyebrow">Project</p>
+        <h3 id="modalTitle">Project title</h3>
+        <p id="modalText"></p>
+        <ul id="modalPoints"></ul>
+        <button class="btn btn--primary" type="button" data-close-modal>Close</button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
